@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bangladesh Tourism - Explore the Beauty of Bangladesh</title>
+    <!-- DaisyUI CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@3.1.1/dist/full.css" rel="stylesheet" type="text/css" />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header/Navbar -->
+    <header class="bg-base-100 shadow-md sticky top-0 z-50">
+<!-- Navbar (English) -->
+<nav class="navbar bg-base-100 shadow-lg fixed top-0 left-0 right-0 z-50">
+  <div class="container mx-auto">
+    <div class="flex-1">
+      <a href="#" class="text-2xl font-bold text-primary">Bangladesh Tourism</a>
+    </div>
+    <div class="flex-none">
+      <ul class="menu menu-horizontal px-1 hidden md:flex">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+
+        <!-- 🔽 Language Switcher -->
+        <li tabindex="0">
+          <details>
+            <summary>🌐 Language</summary>
+            <ul class="p-2 bg-base-100 shadow-lg">
+              <li><a href="#" onclick="changeLanguage('en')">English</a></li>
+              <li><a href="#" onclick="changeLanguage('bn')">বাংলা</a></li>
+              <li><a href="#" onclick="changeLanguage('jp')">日本語</a></li>
+            </ul>
+          </details>
+        </li>
+      </ul>
+
+      <!-- Mobile Menu -->
+      <div class="dropdown dropdown-end md:hidden">
+        <label tabindex="0" class="btn btn-ghost btn-circle">
+          <i class="fas fa-bars text-xl"></i>
+        </label>
+        <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li tabindex="0">
+            <details>
+              <summary>🌐 Language</summary>
+              <ul class="p-2 bg-base-100">
+                <li><a href="#" onclick="changeLanguage('en')">English</a></li>
+                <li><a href="#" onclick="changeLanguage('bn')">বাংলা</a></li>
+                <li><a href="#" onclick="changeLanguage('jp')">日本語</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero min-h-screen hero-bg text-white">
+        <div class="hero-overlay bg-opacity-60"></div>
+        <div class="hero-content text-center">
+            <div class="max-w-3xl">
+                <h1 class="mb-5 text-5xl font-bold">The Most Beautiful Tourist Spots in Bangladesh</h1>
+                <p class="mb-5 text-xl">Explore the breathtaking destinations of Bangladesh filled with natural beauty — Rangamati, Bandarban, Sylhet, Saint Martin, and more await you.</p>
+                <button class="btn btn-primary btn-lg">
+                    Discover Now
+                    <i class="fas fa-arrow-right ml-2"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Destinations -->
+    <section id="destinations" class="py-16 bg-base-200">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 section-title">Popular Tourist Destinations</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Rangamati -->
+                <div class="card bg-base-100 shadow-xl card-hover">
+                    <figure>
+                        <img class="w-full" src="img/r1.jpg" alt="Rangamati" />
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title">Rangamati</h3>
+                        <p>The land of natural beauty — Rangamati. Kaptai Lake, Tribal Cultural Museum, and Shuvolong Waterfall are its main attractions.</p>
+                        <div class="card-actions justify-end">
+                            <button class="btn btn-primary">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Bandarban -->
+                <div class="card bg-base-100 shadow-xl card-hover">
+                    <figure>
+                        <img src="img/Bandarban1.jpg" alt="Bandarban" />
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title">Bandarban</h3>
+                        <p>Home to Bangladesh's highest peaks — Tajingdong, Nilgiri, Nilachal, and Meghla Tourist Center — Bandarban is a paradise for adventure seekers.</p>
+                        <div class="card-actions justify-end">
+                            <button class="btn btn-primary">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sylhet -->
+                <div class="card bg-base-100 shadow-xl card-hover">
+                    <figure>
+                        <img src="img/Sylhet1.jpg" alt="Sylhet" />
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title">Sylhet</h3>
+                        <p>Tea gardens, Jaflong, Ratargul swamp forest, Bichanakandi, and the shrine of Hazrat Shahjalal (R.) make Sylhet a must-visit destination.</p>
+                        <div class="card-actions justify-end">
+                            <button class="btn btn-primary">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Saint Martin -->
+                <div class="card bg-base-100 shadow-xl card-hover">
+                    <figure>
+                        <img src="img/Saint-Martin-Island1.jpg" alt="Saint Martin Island"/>
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title">Saint Martin Island</h3>
+                        <p>Bangladesh's only coral island — Saint Martin. The blue ocean, coral reefs, and stunning sunsets are its main attractions.</p>
+                        <div class="card-actions justify-end">
+                            <button class="btn btn-primary">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sundarbans -->
+                <div class="card bg-base-100 shadow-xl card-hover">
+                    <figure>
+                        <img src="img/Sundarbans1.jpg" alt="Sundarbans" />
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title">Sundarbans</h3>
+                        <p>The world’s largest mangrove forest, home to the Royal Bengal Tiger, located in the southwestern region of Bangladesh.</p>
+                        <div class="card-actions justify-end">
+                            <button class="btn btn-primary">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Cox's Bazar -->
+                <div class="card bg-base-100 shadow-xl card-hover">
+                    <figure>
+                        <img src="img/Cox’s-Bazar1.jpg" alt="Cox's Bazar" />
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title">Cox's Bazar</h3>
+                        <p>The world’s longest natural sea beach — Cox’s Bazar is famous for Himchari, Inani Beach, and Saint Martin Island.</p>
+                        <div class="card-actions justify-end">
+                            <button class="btn btn-primary">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-16 bg-base-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 section-title">Gallery</h2>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <div class="rounded-lg overflow-hidden">
+                    <img src="img/r2.jpg" alt="Sundarbans" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-110" />
+                </div>
+                <div class="rounded-lg overflow-hidden">
+                    <img src="img/lalbag.jpg" alt="Bandarban" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-110" />
+                </div>
+                <div class="rounded-lg overflow-hidden">
+                    <img src="img/Sylhet2.jpg" alt="Sylhet" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-110" />
+                </div>
+                <div class="rounded-lg overflow-hidden">
+                    <img src="img/Saint-Martin-Island1.jpg" alt="Saint Martin" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-110" />
+                </div>
+                <div class="rounded-lg overflow-hidden">
+                    <img src="img/60mosq.jpg" alt="Rangamati" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-110" />
+                </div>
+                <div class="rounded-lg overflow-hidden">
+                    <img src="img/Cox’s-Bazar2.jpg" alt="Cox’s Bazar" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-110" />
+                </div>
+                <div class="rounded-lg overflow-hidden">
+                    <img src="img/ah.jpg" alt="Bangladesh" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-110" />
+                </div>
+                <div class="rounded-lg overflow-hidden">
+                    <img src="img/Bandarban2.jpg" alt="Bandarban" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-110" />
+                </div>
+            </div>
+            
+            <div class="text-center mt-8">
+                <button class="btn btn-outline btn-primary">View All Photos</button>
+            </div>
+        </div>
+    </section>
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-base-200">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 section-title">About Us</h2>
+            
+            <div class="flex flex-col lg:flex-row items-center gap-8">
+                <div class="lg:w-1/2">
+                    <img src="img/b1.jpg" alt="Bangladesh" class="rounded-lg shadow-lg w-full" />
+                </div>
+                <div class="lg:w-1/2">
+                    <h3 class="text-3xl font-bold mb-4">Bangladesh Tourism</h3>
+                    <p class="mb-4 text-lg">We are dedicated to promoting the natural beauty and tourist attractions of Bangladesh to the world. Our goal is to develop the tourism industry and ensure the best travel experience for both local and international travelers.</p>
+                    <p class="mb-4 text-lg">Our team comes from different parts of Bangladesh and shares a deep love for the country's natural wonders. We believe Bangladesh’s tourism industry holds immense potential.</p>
+                    <div class="stats shadow w-full">
+                        <div class="stat">
+                            <div class="stat-figure text-primary">
+                                <i class="fas fa-map-marked-alt text-3xl"></i>
+                            </div>
+                            <div class="stat-title">Tourist Spots</div>
+                            <div class="stat-value text-primary">50+</div>
+                            <div class="stat-desc">Across Bangladesh</div>
+                        </div>
+                        
+                        <div class="stat">
+                            <div class="stat-figure text-secondary">
+                                <i class="fas fa-users text-3xl"></i>
+                            </div>
+                            <div class="stat-title">Happy Travelers</div>
+                            <div class="stat-value text-secondary">10,000+</div>
+                            <div class="stat-desc">Up to 2025</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-base-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 section-title">Contact Us</h2>
+            
+            <div class="flex flex-col lg:flex-row gap-8">
+                <div class="lg:w-1/2">
+                    <div class="card bg-base-200 shadow-xl">
+                        <div class="card-body">
+                            <h3 class="card-title text-2xl mb-4">Get in Touch</h3>
+                            <form id="contactForm" class="space-y-4">
+                                <div class="form-control">
+                                    <label class="label">
+                                        <span class="label-text">Your Name</span>
+                                    </label>
+                                    <input type="text" placeholder="Enter your name" class="input input-bordered" required />
+                                </div>
+                                <div class="form-control">
+                                    <label class="label">
+                                        <span class="label-text">Email</span>
+                                    </label>
+                                    <input type="email" placeholder="Enter your email" class="input input-bordered" required />
+                                </div>
+                                <div class="form-control">
+                                    <label class="label">
+                                        <span class="label-text">Subject</span>
+                                    </label>
+                                    <input type="text" placeholder="Enter subject" class="input input-bordered" required />
+                                </div>
+                                <div class="form-control">
+                                    <label class="label">
+                                        <span class="label-text">Message</span>
+                                    </label>
+                                    <textarea class="textarea textarea-bordered h-24" placeholder="Write your message" required></textarea>
+                                </div>
+                                <div class="form-control mt-6">
+                                    <button type="submit" class="btn btn-primary">Send Message</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2">
+                    <div class="card bg-base-200 shadow-xl h-full">
+                        <div class="card-body">
+                            <h3 class="card-title text-2xl mb-4">Our Address</h3>
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <i class="fas fa-map-marker-alt text-primary mt-1 mr-3"></i>
+                                    <div>
+                                        <h4 class="font-bold">Address</h4>
+                                        <p>Plot #15, Road #27, Block-K, Banani, Dhaka-1213, Bangladesh</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <i class="fas fa-phone text-primary mt-1 mr-3"></i>
+                                    <div>
+                                        <h4 class="font-bold">Phone</h4>
+                                        <p>+8801798080106</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <i class="fas fa-envelope text-primary mt-1 mr-3"></i>
+                                    <div>
+                                        <h4 class="font-bold">Email</h4>
+                                        <p>info@bangladeshtourism.com</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <i class="fas fa-clock text-primary mt-1 mr-3"></i>
+                                    <div>
+                                        <h4 class="font-bold">Office Hours</h4>
+                                        <p>Saturday - Thursday: 9:00 AM - 6:00 PM</p>
+                                        <p>Friday: Closed</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="divider">Follow Us</div>
+                            
+                            <div class="flex justify-center space-x-4">
+                                <a href="#" class="btn btn-circle btn-primary">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="btn btn-circle btn-secondary">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="btn btn-circle btn-accent">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="btn btn-circle btn-info">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scroll Up/Down Button -->
+<button id="scrollBtn" 
+        class="fixed bottom-6 right-6 bg-primary text-white p-4 rounded-full shadow-lg hover:bg-secondary transition duration-300 z-50">
+    <i class="fas fa-arrow-down text-xl"></i>
+</button>
+
+    <!-- Footer -->
+    <footer class="footer footer-center p-10 bg-primary text-primary-content">
+        <div>
+            <i class="fas fa-map-marked-alt text-4xl mb-4"></i>
+            <p class="font-bold text-xl">Bangladesh Tourism</p>
+            <p>Discover the Natural Beauty of Bangladesh</p>
+            <p>Copyright © 2025 - All rights reserved</p>
+        </div>
+        <div>
+            <div class="grid grid-flow-col gap-4">
+                <a href="#"><i class="fab fa-facebook-f text-2xl"></i></a>
+                <a href="#"><i class="fab fa-twitter text-2xl"></i></a>
+                <a href="#"><i class="fab fa-instagram text-2xl"></i></a>
+                <a href="#"><i class="fab fa-youtube text-2xl"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/Script.js"></script>
+</body>
+</html>

@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>বাংলাদেশ পর্যটন - বাংলাদেশের সুন্দরতম স্থান</title>
+    <!-- DaisyUI CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@3.1.1/dist/full.css" rel="stylesheet" type="text/css" />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+    <!-- Header/Navbar -->
+    <header class="bg-base-100 shadow-md sticky top-0 z-50">
+        <!-- Navbar -->
+<!-- Navbar (Bangla) -->
+<nav class="navbar bg-base-100 shadow-lg fixed top-0 left-0 right-0 z-50">
+  <div class="container mx-auto">
+    <div class="flex-1">
+      <a href="#" class="text-2xl font-bold text-primary">বাংলাদেশ ট্যুরিজম</a>
+    </div>
+    <div class="flex-none">
+      <ul class="menu menu-horizontal px-1 hidden md:flex">
+        <li><a href="#home">প্রচ্ছদ</a></li>
+        <li><a href="#destinations">গন্তব্য</a></li>
+        <li><a href="#gallery">গ্যালারি</a></li>
+        <li><a href="#about">আমাদের সম্পর্কে</a></li>
+        <li><a href="#contact">যোগাযোগ</a></li>
+
+        <!-- 🔽 ভাষা পরিবর্তন -->
+        <li tabindex="0">
+          <details>
+            <summary>🌐 ভাষা</summary>
+            <ul class="p-2 bg-base-100 shadow-lg">
+              <li><a href="#" onclick="changeLanguage('en')">English</a></li>
+              <li><a href="#" onclick="changeLanguage('bn')">বাংলা</a></li>
+              <li><a href="#" onclick="changeLanguage('jp')">日本語</a></li>
+            </ul>
+          </details>
+        </li>
+      </ul>
+
+      <!-- মোবাইল মেনু -->
+      <div class="dropdown dropdown-end md:hidden">
+        <label tabindex="0" class="btn btn-ghost btn-circle">
+          <i class="fas fa-bars text-xl"></i>
+        </label>
+        <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52">
+          <li><a href="#home">প্রচ্ছদ</a></li>
+          <li><a href="#destinations">গন্তব্য</a></li>
+          <li><a href="#gallery">গ্যালারি</a></li>
+          <li><a href="#about">আমাদের সম্পর্কে</a></li>
+          <li><a href="#contact">যোগাযোগ</a></li>
+          <li tabindex="0">
+            <details>
+              <summary>🌐 ভাষা</summary>
+              <ul class="p-2 bg-base-100">
+                <li><a href="#" onclick="changeLanguage('en')">English</a></li>
+                <li><a href="#" onclick="changeLanguage('bn')">বাংলা</a></li>
+                <li><a href="#" onclick="changeLanguage('jp')">日本語</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav>
+
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero min-h-screen hero-bg text-white">
+        <div class="hero-overlay bg-opacity-60"></div>
+        <div class="hero-content text-center">
+            <div class="max-w-3xl">
+                <h1 class="mb-5 text-5xl font-bold">বাংলাদেশের সুন্দরতম পর্যটন স্থান</h1>
+                <p class="mb-5 text-xl">প্রাকৃতিক সৌন্দর্যে ভরপুর বাংলাদেশের বিস্ময়কর স্থানগুলো ঘুরে দেখুন। রাঙ্গামাটি, বান্দরবান, সিলেট, সেন্ট মার্টিন সহ অসংখ্য স্থান আপনাকে অপেক্ষা করছে।</p>
+                <button class="btn btn-primary btn-lg">
+                    আবিষ্কার করুন
+                    <i class="fas fa-arrow-right ml-2"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Destinations -->
+    <section id="destinations" class="py-16 bg-base-200">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 section-title">জনপ্রিয় পর্যটন স্থান</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Rangamati -->
+                <div class="card bg-base-100 shadow-xl card-hover">
+                    <figure>
+                        <img class="w-full" src="img/r1.jpg" alt="রাঙ্গামাটি" />
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title">রাঙ্গামাটি</h3>
+                        <p>প্রাকৃতিক সৌন্দর্যের লীলাভূমি রাঙ্গামাটি। কাপ্তাই লেক, উপজাতীয় সাংস্কৃতিক যাদুঘর এবং শুভলং ঝর্ণা এখানকার প্রধান আকর্ষণ।</p>
+                        <div class="card-actions justify-end">
+                            <button class="btn btn-primary">বিস্তারিত দেখুন</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Bandarban -->
+                <div class="card bg-base-100 shadow-xl card-hover">
+                    <figure>
+                        <img src="img/Bandarban1.jpg" alt="বান্দরবান" />
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title">বান্দরবান</h3>
+                        <p>বাংলাদেশের সর্বোচ্চ পর্বতশৃঙ্গ তাজিংডং, নীলগিরি, নীলাচল এবং মেঘলা পর্যটন কেন্দ্রের জন্য বিখ্যাত বান্দরবান।</p>
+                        <div class="card-actions justify-end">
+                            <button class="btn btn-primary">বিস্তারিত দেখুন</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sylhet -->
+                <div class="card bg-base-100 shadow-xl card-hover">
+                    <figure>
+                        <img src="img/Sylhet1.jpg" alt="সিলেট" />
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title">সিলেট</h3>
+                        <p>চা বাগান, জাফলং, রাতারগুল সুন্দরবন, বিছনাকান্দি এবং হযরত শাহজালাল (র.) এর মাজার সিলেটকে করেছে অনন্য।</p>
+                        <div class="card-actions justify-end">
+                            <button class="btn btn-primary">বিস্তারিত দেখুন</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Saint Martin -->
+                <div class="card bg-base-100 shadow-xl card-hover">
+                    <figure>
+                        <img src="img/Saint-Martin-Island1.jpg" alt="সেন্ট মার্টিন"/>
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title">সেন্ট মার্টিন দ্বীপ</h3>
+                        <p>বাংলাদেশের একমাত্র প্রবাল দ্বীপ সেন্ট মার্টিন। নীল সমুদ্র, প্রবাল প্রাচীর এবং সূর্যাস্তের অপূর্ব দৃশ্য এখানকার প্রধান আকর্ষণ।</p>
+                        <div class="card-actions justify-end">
+
+<button class="btn btn-primary">বিস্তারিত দেখুন</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sundarbans -->
+                <div class="card bg-base-100 shadow-xl card-hover">
+                    <figure>
+                        <img src="img/Sundarbans1.jpg" alt="সুন্দরবন" />
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title">সুন্দরবন</h3>
+                        <p>বাংলাদেশের দক্ষিণ-পশ্চিমাঞ্চলে অবস্থিত বিশ্বের বৃহত্তম ম্যানগ্রোভ বন সুন্দরবন, রয়েল বেঙ্গল টাইগারের আবাসস্থল।</p>
+                        <div class="card-actions justify-end">
+                            <button class="btn btn-primary">বিস্তারিত দেখুন</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Cox's Bazar -->
+                <div class="card bg-base-100 shadow-xl card-hover">
+                    <figure>
+                        <img src="img/Cox’s-Bazar1.jpg" alt="কক্সবাজার" />
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title">কক্সবাজার</h3>
+                        <p>বিশ্বের দীর্ঘতম প্রাকৃতিক সমুদ্র সৈকত কক্সবাজার। হিমছড়ি, ইনানী বিচ এবং সেন্ট মার্টিন দ্বীপের জন্য বিখ্যাত।</p>
+                        <div class="card-actions justify-end">
+                            <button class="btn btn-primary">বিস্তারিত দেখুন</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-16 bg-base-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 section-title">গ্যালারি</h2>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <div class="rounded-lg overflow-hidden">
+                    <img src="img/r2.jpg" alt="সুন্দরবন" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-110" />
+                </div>
+                <div class="rounded-lg overflow-hidden">
+                    <img src="img/lalbag.jpg" alt="বান্দরবান" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-110" />
+                </div>
+                <div class="rounded-lg overflow-hidden">
+                    <img src="img/Sylhet2.jpg" alt="সিলেট" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-110" />
+                </div>
+                <div class="rounded-lg overflow-hidden">
+                    <img src="img/Saint-Martin-Island1.jpg" alt="সেন্ট মার্টিন" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-110" />
+                </div>
+                <div class="rounded-lg overflow-hidden">
+                    <img src="img/60mosq.jpg" alt="রাঙ্গামাটি" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-110" />
+                </div>
+                <div class="rounded-lg overflow-hidden">
+                    <img src="img/Cox’s-Bazar2.jpg" alt="কক্সবাজার" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-110" />
+                </div>
+                <div class="rounded-lg overflow-hidden">
+                    <img src="img/ah.jpg" alt="বাংলাদেশ" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-110" />
+                </div>
+                <div class="rounded-lg overflow-hidden">
+                    <img src="img/Bandarban2.jpg" alt="বান্দরবান" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-110" />
+                </div>
+            </div>
+            
+            <div class="text-center mt-8">
+                <button class="btn btn-outline btn-primary">সমস্ত ছবি দেখুন</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-base-200">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 section-title">আমাদের সম্পর্কে</h2>
+            
+            <div class="flex flex-col lg:flex-row items-center gap-8">
+                <div class="lg:w-1/2">
+                    <img src="img/b1.jpg" alt="বাংলাদেশ" class="rounded-lg shadow-lg w-full" />
+                </div>
+                <div class="lg:w-1/2">
+                    <h3 class="text-3xl font-bold mb-4">বাংলাদেশ পর্যটন</h3>
+                    <p class="mb-4 text-lg">আমরা বাংলাদেশের প্রাকৃতিক সৌন্দর্য এবং পর্যটন স্থানগুলোকে বিশ্বব্যাপী পরিচিত করার লক্ষ্যে কাজ করছি। আমাদের লক্ষ্য বাংলাদেশের পর্যটন শিল্পকে উন্নত করা এবং দেশি-বিদেশি পর্যটকদের জন্য সেরা অভিজ্ঞতা নিশ্চিত করা।</p>
+                    <p class="mb-4 text-lg">আমাদের দল বাংলাদেশের বিভিন্ন প্রান্ত থেকে এসেছে এবং আমরা প্রত্যেকেই বাংলাদেশের প্রাকৃতিক সৌন্দর্যের প্রতি গভীর ভালোবাসা রাখি। আমরা বিশ্বাস করি বাংলাদেশের পর্যটন শিল্পে বিশাল সম্ভাবনা রয়েছে।</p>
+                    <div class="stats shadow w-full">
+                        <div class="stat">
+                            <div class="stat-figure text-primary">
+                                <i class="fas fa-map-marked-alt text-3xl"></i>
+                            </div>
+                            <div class="stat-title">পর্যটন স্থান</div>
+                            <div class="stat-value text-primary">৫০+</div>
+                            <div class="stat-desc">পুরো বাংলাদেশ জুড়ে</div>
+                        </div>
+                        
+                        <div class="stat">
+                            <div class="stat-figure text-secondary">
+                                <i class="fas fa-users text-3xl"></i>
+                            </div>
+                            <div class="stat-title">সন্তুষ্ট ভ্রমণকারী</div>
+                            <div class="stat-value text-secondary">১০,০০০+</div>
+                            <div class="stat-desc">২০২৫ সাল পর্যন্ত</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-base-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 section-title">যোগাযোগ করুন</h2>
+            
+            <div class="flex flex-col lg:flex-row gap-8">
+                <div class="lg:w-1/2">
+                    <div class="card bg-base-200 shadow-xl">
+                        <div class="card-body">
+                            <h3 class="card-title text-2xl mb-4">আমাদের সাথে যোগাযোগ করুন</h3>
+                            <form id="contactForm" class="space-y-4">
+                                <div class="form-control">
+                                    <label class="label">
+                                        <span class="label-text">আপনার নাম</span>
+                                    </label>
+                                    <input type="text" placeholder="আপনার নাম লিখুন" class="input input-bordered" required />
+                                </div>
+                                <div class="form-control">
+                                    <label class="label">
+                                        <span class="label-text">ইমেইল</span>
+                                    </label>
+                                    <input type="email" placeholder="আপনার ইমেইল লিখুন" class="input input-bordered" required />
+                                </div>
+                                <div class="form-control">
+                                    <label class="label">
+                                        <span class="label-text">বিষয়</span>
+                                    </label>
+                                    <input type="text" placeholder="বিষয় লিখুন" class="input input-bordered" required />
+                                </div>
+                                <div class="form-control">
+                                    <label class="label">
+                                        <span class="label-text">বার্তা</span>
+                                    </label>
+                                    <textarea class="textarea textarea-bordered h-24" placeholder="আপনার বার্তা লিখুন" required></textarea>
+                                </div>
+                                <div class="form-control mt-6">
+                                    <button type="submit" class="btn btn-primary">বার্তা পাঠান</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2">
+                    <div class="card bg-base-200 shadow-xl h-full">
+                        <div class="card-body">
+                            <h3 class="card-title text-2xl mb-4">আমাদের ঠিকানা</h3>
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <i class="fas fa-map-marker-alt text-primary mt-1 mr-3"></i>
+                                    <div>
+                                        <h4 class="font-bold">ঠিকানা</h4>
+                                        <p>প্লট # ১৫, রোড # ২৭, ব্লক-কে, বনানী, ঢাকা-১২১৩, বাংলাদেশ</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <i class="fas fa-phone text-primary mt-1 mr-3"></i>
+                                    <div>
+                                        <h4 class="font-bold">ফোন</h4>
+                                        <p>+৮৮-০১৭৯-৮০৮০১০৬</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <i class="fas fa-envelope text-primary mt-1 mr-3"></i>
+                                    <div>
+                                        <h4 class="font-bold">ইমেইল</h4>
+                                        <p>info@bangladeshtourism.com</p>
+                                    </div>
+                                </div>
+                                
+<div class="flex items-start">
+                                    <i class="fas fa-clock text-primary mt-1 mr-3"></i>
+                                    <div>
+                                        <h4 class="font-bold">কার্যসময়</h4>
+                                        <p>শনিবার - বৃহস্পতিবার: সকাল ৯টা - সন্ধ্যা ৬টা</p>
+                                        <p>শুক্রবার: বন্ধ</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="divider">অনুসরণ করুন</div>
+                            
+                            <div class="flex justify-center space-x-4">
+                                <a href="#" class="btn btn-circle btn-primary">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="btn btn-circle btn-secondary">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="btn btn-circle btn-accent">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="btn btn-circle btn-info">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+      <!-- Scroll Up/Down Button -->
+<button id="scrollBtn" 
+        class="fixed bottom-6 right-6 bg-primary text-white p-4 rounded-full shadow-lg hover:bg-secondary transition duration-300 z-50">
+    <i class="fas fa-arrow-down text-xl"></i>
+</button>
+
+    <!-- Footer -->
+    <footer class="footer footer-center p-10 bg-primary text-primary-content">
+        <div>
+            <i class="fas fa-map-marked-alt text-4xl mb-4"></i>
+            <p class="font-bold text-xl">বাংলাদেশ পর্যটন</p>
+            <p>বাংলাদেশের প্রাকৃতিক সৌন্দর্য আবিষ্কার করুন</p>
+            <p>Copyright © 2025 - All rights reserved</p>
+        </div>
+        <div>
+            <div class="grid grid-flow-col gap-4">
+                <a href="#"><i class="fab fa-facebook-f text-2xl"></i></a>
+                <a href="#"><i class="fab fa-twitter text-2xl"></i></a>
+                <a href="#"><i class="fab fa-instagram text-2xl"></i></a>
+                <a href="#"><i class="fab fa-youtube text-2xl"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/Script.js">
+    </script>
+</body>
+</html>
