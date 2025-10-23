@@ -86,3 +86,11 @@ scrollBtn.addEventListener("click", () => {
     nextSection.scrollIntoView({ behavior: "smooth" });
   }
 });
+
+
+ document.getElementById("discoverBtn").addEventListener("click", function() {
+    // Replace the link below with your desired site
+    window.open("../discover.html", "_blank");
+});
+
+

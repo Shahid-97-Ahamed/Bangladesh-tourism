@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful Bangladesh - Sundarbans</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a472a 0%, #2c7744 100%);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+            font-weight: 700;
+        }
+        
+        .subtitle {
+            font-size: 1.4rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .image-container {
+            position: relative;
+            width: 90%;
+            max-width: 800px;
+            margin: 0 auto 40px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            cursor: pointer;
+            transform: scale(0.95);
+            transition: transform 0.5s ease;
+        }
+        
+        .image-container:hover {
+            transform: scale(1);
+        }
+        
+        .main-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.8s ease;
+        }
+        
+        .image-container:hover .main-image {
+            transform: scale(1.05);
+        }
+        
+        .image-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(26, 71, 42, 0.7);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            padding: 20px;
+        }
+        
+        .image-container:hover .image-overlay {
+            opacity: 1;
+        }
+        
+        .overlay-title {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        .overlay-text {
+            font-size: 1.2rem;
+            max-width: 500px;
+            line-height: 1.6;
+        }
+        
+        .explore-btn {
+            background: #f9a826;
+            color: #1a472a;
+            border: none;
+            padding: 14px 35px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            margin-top: 25px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .explore-btn:hover {
+            background: #ffb83d;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .info-box {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 25px;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: left;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .info-title {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: #f9a826;
+            text-align: center;
+        }
+        
+        .info-text {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+        
+        .features {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+        
+        .feature {
+            text-align: center;
+            width: 150px;
+            margin: 10px;
+        }
+        
+        .feature i {
+            font-size: 2.5rem;
+            color: #f9a826;
+            margin-bottom: 10px;
+        }
+        
+        .feature-text {
+            font-size: 1rem;
+        }
+        
+        .floating-elements {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: -1;
+        }
+        
+        .floating-element {
+            position: absolute;
+            opacity: 0.7;
+        }
+        
+        .floating-1 {
+            top: 10%;
+            left: 5%;
+            animation: float 8s ease-in-out infinite;
+        }
+        
+        .floating-2 {
+            top: 70%;
+            right: 10%;
+            animation: float 10s ease-in-out infinite;
+        }
+        
+        .floating-3 {
+            bottom: 20%;
+            left: 15%;
+            animation: float 12s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .overlay-title {
+                font-size: 1.8rem;
+            }
+            
+            .overlay-text {
+                font-size: 1rem;
+            }
+            
+            .info-title {
+                font-size: 1.5rem;
+            }
+            
+            .info-text {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="floating-elements">
+        <div class="floating-element floating-1">
+            <i class="fas fa-leaf fa-3x"></i>
+        </div>
+        <div class="floating-element floating-2">
+            <i class="fas fa-water fa-3x"></i>
+        </div>
+        <div class="floating-element floating-3">
+            <i class="fas fa-tree fa-3x"></i>
+        </div>
+    </div>
+
+    <div class="container explore-btn">
+        <h1>Beautiful Bangladesh</h1>
+        <p class="subtitle">Discover the enchanting Sundarbans, the world's largest mangrove forest</p>
+        
+        <div class="image-container">
+            <img src="img/Sundarbans2.jpg" alt="Sundarbans Mangrove Forest" class="main-image">
+            <div class="image-overlay">
+                <h2 class="overlay-title">Sundarbans Mangrove Forest</h2>
+                <p class="overlay-text">Home to the Royal Bengal Tiger and a UNESCO World Heritage Site, this unique ecosystem spans Bangladesh and India with its intricate network of tidal waterways and small islands.</p>
+            </div>
+        </div>
+        
+        <button class="explore-btn">
+            <i class="fas fa-compass"></i> Explore More
+        </button>
+        
+        <div class="info-box">
+            <h2 class="info-title">About the Sundarbans</h2>
+            <p class="info-text">The Sundarbans is a vast forest in the coastal region of the Bay of Bengal. It is the largest tidal halophytic mangrove forest in the world. The Sundarbans is a UNESCO World Heritage Site, famous for its rich biodiversity and the Royal Bengal Tigers.</p>
+            <p class="info-text">Spanning over 10,000 square kilometers, with about 6,000 square kilometers in Bangladesh, this unique ecosystem supports a remarkable variety of flora and fauna, including 260 bird species, the Bengal tiger, and other threatened species.</p>
+            
+            <div class="features">
+                <div class="feature">
+                    <i class="fas fa-paw"></i>
+                    <p class="feature-text">Royal Bengal Tigers</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-ship"></i>
+                    <p class="feature-text">Boat Tours</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-binoculars"></i>
+                    <p class="feature-text">Wildlife Watching</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-tree"></i>
+                    <p class="feature-text">Mangrove Forests</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Add some interactive animation to the image
+        const imageContainer = document.querySelector('.image-container');
+        const exploreBtn = document.querySelector('.explore-btn');
+        const exploreBtn2 = document.querySelector('.explore-btn2');
+        const exploreBtn3 = document.querySelector('.explore-btn3');
+
+        // Pulsing animation for the image container
+        setInterval(() => {
+            imageContainer.style.transform = 'scale(0.98)';
+            setTimeout(() => {
+                imageContainer.style.transform = 'scale(1)';
+            }, 1000);
+        }, 4000);
+        
+        // Button click effect
+        exploreBtn.addEventListener('click', () => {
+            exploreBtn.style.transform = 'scale(0.95)';
+            setTimeout(() => {
+                exploreBtn.style.transform = 'scale(1)';
+            }, 200);
+            
+            // Show a temporary message
+            const originalText = exploreBtn.innerHTML;
+            exploreBtn.innerHTML = '<i class="fas fa-check"></i> Opening Gallery...';
+            
+            setTimeout(() => {
+                exploreBtn.innerHTML = originalText;
+            }, 1500);
+        });
+        
+        // Add floating animation to the info box on scroll
+        window.addEventListener('scroll', () => {
+            const infoBox = document.querySelector('.info-box');
+            const scrollPosition = window.scrollY;
+            
+            if (scrollPosition > 100) {
+                infoBox.style.transform = `translateY(${Math.sin(scrollPosition / 50) * 5}px)`;
+            }
+        });
+
+         document.querySelector(".explore-btn").addEventListener("click", function() {
+    document.querySelector("#gallery").scrollIntoView({
+      behavior: "smooth"  // makes the scroll smooth
+    });
+  });
+
+  document.addEventListener("DOMContentLoaded", () => {
+  const exploreBtn = document.querySelector(".explore-btn, .explore-btn2, .explore-btn3");
+
+  if (exploreBtn) {
+    exploreBtn.addEventListener("click", () => {
+      // Go back to your main homepage
+      window.location.href = "../index_en.html";
+    });
+  }
+});
+
+    </script>
+   
+
+    <!-- <script src="js/Script.js"></script> -->
+</body>
+</html>
